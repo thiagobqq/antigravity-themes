@@ -1,0 +1,143 @@
+/* ==========================================================================
+ * Debug Neon Green — Diagnostic Coverage Theme
+ * Intentionally loud green palette across EVERY Antigravity 2.0 token so any
+ * unthemed gray/black/white pixel immediately stands out in screenshots.
+ * ========================================================================== */
+
+:root,
+:root.dark,
+:root[data-theme="dark"],
+html,
+html.dark,
+body,
+body[data-agy-theme],
+body[data-agy-theme].dark,
+body[data-agy-theme] .agy-inset-shell,
+.dark .agy-inset-shell {
+  color-scheme: dark !important;
+
+  /* --- Shell & Outer Frame --- */
+  --body-background: #002b07 !important;
+  --shell: #002b07 !important;
+  --shell-canvas: #002b07 !important;
+
+  /* --- Core Surfaces --- */
+  --background: #00420d !important;
+  --color-background: #00420d !important;
+  --content: #00420d !important;
+
+  --sidebar: #003309 !important;
+  --color-sidebar: #003309 !important;
+  --sidebar-muted: #004d10 !important;
+  --color-sidebar-muted: #004d10 !important;
+  --sidebar-secondary: #006616 !important;
+  --color-sidebar-secondary: #006616 !important;
+
+  --card: #005712 !important;
+  --color-card: #005712 !important;
+  --popover: #006115 !important;
+  --secondary: #00731a !important;
+  --color-secondary: #00731a !important;
+  --muted: #004d10 !important;
+  --color-muted: #004d10 !important;
+  --input: #00360a !important;
+  --accent: #008a1f !important;
+
+  /* --- Onyx & Glass Surfaces (Composer, Selected Rows, Fastpick, Popovers) --- */
+  --onyx-frame: #00380b !important;
+  --onyx-well: #002e08 !important;
+  --onyx-raised: #006917 !important;
+  --onyx-selected: #00851e !important;
+  --onyx-key: #009c24 !important;
+
+  --glass: rgba(0, 105, 23, 0.92) !important;
+  --glass-border: #00ff41 !important;
+  --glass-highlight: rgba(140, 255, 160, 0.35) !important;
+  --glass-shadow: 0 12px 32px rgba(0, 40, 5, 0.75) !important;
+  --scrim: rgba(0, 35, 5, 0.55) !important;
+
+  /* --- Typography --- */
+  --foreground: #e6ffe6 !important;
+  --color-foreground: #e6ffe6 !important;
+  --card-foreground: #e6ffe6 !important;
+  --popover-foreground: #e6ffe6 !important;
+  --secondary-foreground: #b8ffbe !important;
+  --color-secondary-foreground: #b8ffbe !important;
+  --muted-foreground: #7dff8c !important;
+  --color-muted-foreground: #7dff8c !important;
+  --accent-foreground: #ffffff !important;
+  --placeholder: #4ce65e !important;
+  --color-placeholder: #4ce65e !important;
+  --code-foreground: #c4ff4d !important;
+  --color-code: #c4ff4d !important;
+
+  /* --- Borders & Rings --- */
+  --border: #00e63b !important;
+  --color-border: #00e63b !important;
+  --card-border: #00ff41 !important;
+  --color-card-border: #00ff41 !important;
+  --card-edge: #39ff14 !important;
+  --sash-line: #39ff14 !important;
+  --sash-glow: rgba(57, 255, 20, 0.35) !important;
+  --ring: #39ff14 !important;
+  --nux-focus-ring: #39ff14 !important;
+
+  /* --- Accents & CTA --- */
+  --primary: #39ff14 !important;
+  --color-primary: #39ff14 !important;
+  --primary-foreground: #002405 !important;
+  --color-primary-foreground: #002405 !important;
+  --cta: #39ff14 !important;
+  --cta-foreground: #002405 !important;
+  --link: #9eff00 !important;
+  --color-link: #9eff00 !important;
+  --success: #50ff7b !important;
+  --color-success: #50ff7b !important;
+  --warning: #d4ff00 !important;
+  --color-warning: #d4ff00 !important;
+  --error: #ff5c8a !important;
+  --color-error: #ff5c8a !important;
+
+  /* --- Auxiliary / Swarm Pane (--sw-*) --- */
+  --sw-bg: #003309 !important;
+  --sw-card: #005712 !important;
+  --sw-secondary: #00731a !important;
+  --sw-muted: #004d10 !important;
+  --sw-fg: #e6ffe6 !important;
+  --sw-fg-2: #b8ffbe !important;
+  --sw-fg-muted: #7dff8c !important;
+  --sw-fg-faint: #4ce65e !important;
+  --sw-border: #00e63b !important;
+  --sw-card-border: #00ff41 !important;
+  --sw-primary: #39ff14 !important;
+  --sw-primary-fg: #002405 !important;
+  --sw-hover: rgba(57, 255, 20, 0.16) !important;
+  --sw-press: rgba(57, 255, 20, 0.28) !important;
+  --sw-fill: rgba(57, 255, 20, 0.14) !important;
+  --sw-field: rgba(0, 45, 8, 0.85) !important;
+
+  /* --- Charts --- */
+  --chart-1: #39ff14 !important;
+  --chart-2: #00ff88 !important;
+  --chart-3: #b8ff00 !important;
+  --chart-4: #00e5a0 !important;
+  --chart-5: #7cff4f !important;
+  --chart-6: #d9ff66 !important;
+}
+
+html,
+body {
+  background-color: #002b07 !important;
+  color: #e6ffe6 !important;
+}
+
+body[data-agy-theme] .surface-composer > .surface-composer-card,
+body[data-agy-theme].dark .surface-composer > .surface-composer-card {
+  background-color: #006917 !important;
+  border: 1px solid #00ff41 !important;
+}
+
+pre {
+  background-color: #002406 !important;
+  border: 1px solid #00e63b !important;
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Debug Neon Green",
+  "author": "antigravity-themes",
+  "version": "1.0.0",
+  "description": "High-contrast neon green diagnostic theme for checking UI coverage.",
+  "mode": "dark",
+  "windowOpacity": 1,
+  "preview": {
+    "bg": "#00380a",
+    "surface": "#005c12",
+    "border": "#00ff41",
+    "accent": "#39ff14",
+    "text": "#e6ffe6"
+  }
+}

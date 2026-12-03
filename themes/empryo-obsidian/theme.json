@@ -1,0 +1,21 @@
+{
+  "name": "Empryo Obsidian",
+  "author": "antigravity-themes",
+  "version": "2.0.0",
+  "description": "Dark frosted glassmorphism with acrylic blur, subtle grain, and 1px hairline borders.",
+  "mode": "dark",
+  "windowOpacity": 1,
+  "glass": {
+    "surfaceAlpha": 0.78,
+    "blur": 28,
+    "noise": 0.05,
+    "vignette": true
+  },
+  "preview": {
+    "bg": "#15191d",
+    "surface": "#1e2328",
+    "border": "#303840",
+    "accent": "#c8d0db",
+    "text": "#e8eaed"
+  }
+}

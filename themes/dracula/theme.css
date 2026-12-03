@@ -1,0 +1,190 @@
+/* ==========================================================================
+ * Dracula (Classic) — Antigravity 2.0 Custom Theme (Full Coverage)
+ * Official Dracula Palette:
+ *   Background:   #282a36   | Current Line: #44475a
+ *   Foreground:   #f8f8f2   | Comment:      #6272a4
+ *   Purple:       #bd93f9   | Pink:         #ff79c6
+ *   Cyan:         #8be9fd   | Green:        #50fa7b
+ *   Yellow:       #f1fa8c   | Orange:       #ffb86c
+ *   Red:          #ff5555
+ * ========================================================================== */
+
+:root,
+:root.dark,
+:root[data-theme="dark"],
+html,
+html.dark,
+body,
+body[data-agy-theme],
+body[data-agy-theme].dark,
+body[data-agy-theme] .agy-inset-shell,
+.dark .agy-inset-shell {
+  color-scheme: dark !important;
+
+  /* --- Shell & Outer Frame --- */
+  --body-background: #21222c !important;
+  --shell: #21222c !important;
+  --shell-canvas: #21222c !important;
+
+  /* --- Core Surfaces --- */
+  --background: #282a36 !important;
+  --color-background: #282a36 !important;
+  --content: #282a36 !important;
+
+  --sidebar: #21222c !important;
+  --color-sidebar: #21222c !important;
+  --sidebar-muted: #2c2f3f !important;
+  --color-sidebar-muted: #2c2f3f !important;
+  --sidebar-secondary: #383b4c !important;
+  --color-sidebar-secondary: #383b4c !important;
+
+  --card: #303341 !important;
+  --color-card: #303341 !important;
+  --popover: #2d303e !important;
+  --secondary: #383b4c !important;
+  --color-secondary: #383b4c !important;
+  --muted: #2e3140 !important;
+  --color-muted: #2e3140 !important;
+  --input: #21222c !important;
+  --accent: #44475a !important;
+
+  /* --- Onyx & Glass Surfaces --- */
+  --onyx-frame: #21222c !important;
+  --onyx-well: #1d1e27 !important;
+  --onyx-raised: #303341 !important;
+  --onyx-selected: #44475a !important;
+  --onyx-key: #44475a !important;
+
+  --glass: rgba(48, 51, 65, 0.92) !important;
+  --glass-border: rgba(98, 114, 164, 0.36) !important;
+  --glass-highlight: rgba(189, 147, 249, 0.12) !important;
+  --glass-shadow: 0 18px 40px -12px rgba(15, 16, 22, 0.65) !important;
+  --scrim: rgba(18, 19, 26, 0.55) !important;
+
+  /* --- Typography --- */
+  --foreground: #f8f8f2 !important;
+  --color-foreground: #f8f8f2 !important;
+  --card-foreground: #f8f8f2 !important;
+  --popover-foreground: #f8f8f2 !important;
+  --secondary-foreground: #e2e4ec !important;
+  --color-secondary-foreground: #e2e4ec !important;
+  --muted-foreground: #96a2c7 !important;
+  --color-muted-foreground: #96a2c7 !important;
+  --accent-foreground: #f8f8f2 !important;
+  --placeholder: #6272a4 !important;
+  --color-placeholder: #6272a4 !important;
+  --code-foreground: #f8f8f2 !important;
+  --color-code: #f8f8f2 !important;
+
+  /* --- Borders & Rings --- */
+  --border: rgba(98, 114, 164, 0.28) !important;
+  --color-border: rgba(98, 114, 164, 0.28) !important;
+  --card-border: rgba(98, 114, 164, 0.34) !important;
+  --color-card-border: rgba(98, 114, 164, 0.34) !important;
+  --card-edge: rgba(189, 147, 249, 0.2) !important;
+  --sash-line: rgba(189, 147, 249, 0.35) !important;
+  --sash-glow: rgba(189, 147, 249, 0.1) !important;
+  --ring: rgba(189, 147, 249, 0.55) !important;
+  --nux-focus-ring: rgba(189, 147, 249, 0.6) !important;
+
+  /* --- Accents & Status --- */
+  --primary: #bd93f9 !important;
+  --color-primary: #bd93f9 !important;
+  --primary-foreground: #21222c !important;
+  --color-primary-foreground: #21222c !important;
+  --cta: #bd93f9 !important;
+  --cta-foreground: #21222c !important;
+  --link: #8be9fd !important;
+  --color-link: #8be9fd !important;
+  --success: #50fa7b !important;
+  --color-success: #50fa7b !important;
+  --warning: #f1fa8c !important;
+  --color-warning: #f1fa8c !important;
+  --error: #ff5555 !important;
+  --color-error: #ff5555 !important;
+  --destructive: #ff5555 !important;
+  --destructive-foreground: #f8f8f2 !important;
+
+  /* --- Auxiliary / Swarm Pane Tokens (--sw-*) --- */
+  --sw-bg: #21222c !important;
+  --sw-card: #303341 !important;
+  --sw-secondary: #383b4c !important;
+  --sw-muted: #2c2f3d !important;
+  --sw-fg: #f8f8f2 !important;
+  --sw-fg-2: #e2e4ec !important;
+  --sw-fg-muted: #96a2c7 !important;
+  --sw-fg-faint: #6272a4 !important;
+  --sw-border: rgba(98, 114, 164, 0.28) !important;
+  --sw-card-border: rgba(98, 114, 164, 0.34) !important;
+  --sw-primary: #bd93f9 !important;
+  --sw-primary-fg: #21222c !important;
+  --sw-success: #50fa7b !important;
+  --sw-warning: #f1fa8c !important;
+  --sw-hover: rgba(189, 147, 249, 0.08) !important;
+  --sw-press: rgba(189, 147, 249, 0.16) !important;
+  --sw-fill: rgba(68, 71, 90, 0.55) !important;
+  --sw-field: rgba(33, 34, 44, 0.85) !important;
+
+  /* --- Chart / Telemetry Series --- */
+  --chart-1: #bd93f9 !important;
+  --chart-2: #50fa7b !important;
+  --chart-3: #8be9fd !important;
+  --chart-4: #ff79c6 !important;
+  --chart-5: #ffb86c !important;
+  --chart-6: #f1fa8c !important;
+}
+
+html,
+body {
+  background-color: #21222c !important;
+  color: #f8f8f2 !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background: rgba(189, 147, 249, 0.32) !important;
+  color: #f8f8f2 !important;
+}
+
+textarea,
+input[type="text"],
+input[type="search"],
+[contenteditable="true"] {
+  caret-color: #ff79c6 !important;
+}
+
+a {
+  color: #8be9fd;
+}
+
+pre {
+  background-color: #21222c !important;
+  border: 1px solid rgba(98, 114, 164, 0.32) !important;
+  border-radius: 8px !important;
+}
+
+:not(pre) > code {
+  background-color: #44475a !important;
+  color: #ff79c6 !important;
+  border: 1px solid rgba(189, 147, 249, 0.22) !important;
+  border-radius: 5px !important;
+  padding: 0.1em 0.38em;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(98, 114, 164, 0.45);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(189, 147, 249, 0.65);
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Dracula",
+  "author": "antigravity-themes",
+  "version": "1.0.0",
+  "description": "Classic Dracula palette with purple, cyan, pink, and neon green on #282A36.",
+  "mode": "dark",
+  "preview": {
+    "bg": "#282a36",
+    "surface": "#343746",
+    "border": "#44475a",
+    "accent": "#bd93f9",
+    "text": "#f8f8f2"
+  }
+}

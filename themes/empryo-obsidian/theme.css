@@ -1,0 +1,224 @@
+/* ==========================================================================
+ * Empryo Obsidian v2.0 — Dark Frosted Glassmorphism + Acrylic Blur
+ *   - Real Acrylic Backdrop (Desktop Wallpaper or Custom Image + GPU Blur)
+ *   - Subtle Film Grain (SVG Noise) + Vignette + Ambient Lighting
+ *   - Inner Edge Highlights (1px rim) + Layered Floating Shadows
+ *   - 100% Opaque, Razor-Sharp Typography & Icons
+ * ========================================================================== */
+
+:root,
+:root.dark,
+:root[data-theme="dark"],
+html,
+html.dark,
+body,
+body[data-agy-theme],
+body[data-agy-theme].dark,
+body[data-agy-theme] .agy-inset-shell,
+.dark .agy-inset-shell {
+  color-scheme: dark !important;
+
+  /* --- Shell & Outer Frame (Lets Acrylic Backdrop Shine Through) --- */
+  --body-background: transparent !important;
+  --shell: rgba(15, 19, 23, calc(var(--agy-glass-alpha, 0.78) * 0.82)) !important;
+  --shell-canvas: rgba(15, 19, 23, calc(var(--agy-glass-alpha, 0.78) * 0.82)) !important;
+
+  /* --- Frosted Dark Glass Panels --- */
+  --background: rgba(20, 24, 28, var(--agy-glass-alpha, 0.78)) !important;
+  --color-background: rgba(20, 24, 28, var(--agy-glass-alpha, 0.78)) !important;
+  --content: rgba(20, 24, 28, var(--agy-glass-alpha, 0.78)) !important;
+
+  --sidebar: rgba(16, 20, 24, calc(var(--agy-glass-alpha, 0.78) * 0.88)) !important;
+  --color-sidebar: rgba(16, 20, 24, calc(var(--agy-glass-alpha, 0.78) * 0.88)) !important;
+  --sidebar-muted: rgba(255, 255, 255, 0.055) !important;
+  --color-sidebar-muted: rgba(255, 255, 255, 0.055) !important;
+  --sidebar-secondary: rgba(255, 255, 255, 0.09) !important;
+  --color-sidebar-secondary: rgba(255, 255, 255, 0.09) !important;
+
+  --card: rgba(26, 31, 36, var(--agy-glass-alpha, 0.78)) !important;
+  --color-card: rgba(26, 31, 36, var(--agy-glass-alpha, 0.78)) !important;
+  --popover: rgba(22, 26, 31, 0.9) !important;
+  --secondary: rgba(34, 40, 46, var(--agy-glass-alpha, 0.78)) !important;
+  --color-secondary: rgba(34, 40, 46, var(--agy-glass-alpha, 0.78)) !important;
+  --muted: rgba(22, 26, 31, var(--agy-glass-alpha, 0.78)) !important;
+  --color-muted: rgba(22, 26, 31, var(--agy-glass-alpha, 0.78)) !important;
+  --input: rgba(18, 22, 26, var(--agy-glass-alpha, 0.78)) !important;
+  --accent: rgba(42, 48, 56, 0.82) !important;
+
+  /* --- Onyx & Frosted Glass Surfaces --- */
+  --onyx-frame: rgba(16, 20, 24, var(--agy-glass-alpha, 0.78)) !important;
+  --onyx-well: rgba(13, 16, 20, var(--agy-glass-alpha, 0.78)) !important;
+  --onyx-raised: rgba(25, 30, 35, var(--agy-glass-alpha, 0.78)) !important;
+  --onyx-selected: rgba(44, 52, 60, 0.76) !important;
+  --onyx-key: rgba(48, 56, 65, 0.84) !important;
+
+  --glass: rgba(22, 27, 32, var(--agy-glass-alpha, 0.78)) !important;
+  --glass-border: rgba(255, 255, 255, 0.085) !important;
+  --glass-highlight: rgba(255, 255, 255, 0.06) !important;
+  --glass-shadow: 0 12px 36px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.05) !important;
+  --scrim: rgba(8, 10, 12, 0.48) !important;
+
+  /* --- Typography (100% Opaque & Crisp) --- */
+  --foreground: #e8eaed !important;
+  --color-foreground: #e8eaed !important;
+  --card-foreground: #e8eaed !important;
+  --popover-foreground: #e8eaed !important;
+  --secondary-foreground: #c7cdd6 !important;
+  --color-secondary-foreground: #c7cdd6 !important;
+  --muted-foreground: #8a94a0 !important;
+  --color-muted-foreground: #8a94a0 !important;
+  --accent-foreground: #f2f4f7 !important;
+  --placeholder: #656f7b !important;
+  --color-placeholder: #656f7b !important;
+  --code-foreground: #dae1eb !important;
+  --color-code: #dae1eb !important;
+
+  /* --- Inner Edge Highlights & Hairline Borders --- */
+  --border: rgba(255, 255, 255, 0.075) !important;
+  --color-border: rgba(255, 255, 255, 0.075) !important;
+  --card-border: rgba(255, 255, 255, 0.09) !important;
+  --color-card-border: rgba(255, 255, 255, 0.09) !important;
+  --card-edge: rgba(255, 255, 255, 0.095) !important;
+  --sash-line: rgba(255, 255, 255, 0.16) !important;
+  --sash-glow: rgba(255, 255, 255, 0.04) !important;
+  --ring: rgba(200, 208, 219, 0.3) !important;
+  --nux-focus-ring: rgba(200, 208, 219, 0.35) !important;
+
+  /* --- Accents & Status --- */
+  --primary: #d4dbe5 !important;
+  --color-primary: #d4dbe5 !important;
+  --primary-foreground: #121518 !important;
+  --color-primary-foreground: #121518 !important;
+  --cta: #d4dbe5 !important;
+  --cta-foreground: #121518 !important;
+  --link: #8fb4e8 !important;
+  --color-link: #8fb4e8 !important;
+  --success: #7aae66 !important;
+  --color-success: #7aae66 !important;
+  --warning: #cfb55a !important;
+  --color-warning: #cfb55a !important;
+  --error: #d97373 !important;
+  --color-error: #d97373 !important;
+  --destructive: #c85a5a !important;
+  --destructive-foreground: #f5f6f8 !important;
+
+  /* --- Auxiliary / Swarm Pane (--sw-*) --- */
+  --sw-bg: rgba(16, 20, 24, calc(var(--agy-glass-alpha, 0.78) * 0.88)) !important;
+  --sw-card: rgba(26, 31, 36, var(--agy-glass-alpha, 0.78)) !important;
+  --sw-secondary: rgba(34, 40, 46, var(--agy-glass-alpha, 0.78)) !important;
+  --sw-muted: rgba(22, 26, 31, var(--agy-glass-alpha, 0.78)) !important;
+  --sw-fg: #e8eaed !important;
+  --sw-fg-2: #c7cdd6 !important;
+  --sw-fg-muted: #8a94a0 !important;
+  --sw-fg-faint: #656f7b !important;
+  --sw-border: rgba(255, 255, 255, 0.075) !important;
+  --sw-card-border: rgba(255, 255, 255, 0.09) !important;
+  --sw-primary: #d4dbe5 !important;
+  --sw-primary-fg: #121518 !important;
+  --sw-success: #7aae66 !important;
+  --sw-warning: #cfb55a !important;
+  --sw-hover: rgba(255, 255, 255, 0.055) !important;
+  --sw-press: rgba(255, 255, 255, 0.095) !important;
+  --sw-fill: rgba(255, 255, 255, 0.065) !important;
+  --sw-field: rgba(255, 255, 255, 0.045) !important;
+
+  /* --- Chart / Telemetry Series --- */
+  --chart-1: #8fb4e8 !important;
+  --chart-2: #7aae66 !important;
+  --chart-3: #cfb55a !important;
+  --chart-4: #a899d6 !important;
+  --chart-5: #d98673 !important;
+  --chart-6: #6db8b2 !important;
+}
+
+/* --- Keep Base Layer Clear so #agy-themes-acrylic-backdrop Shows Behind UI --- */
+html,
+body {
+  background: #12161a !important;
+  color: #e8eaed !important;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+/* Lift React root above #agy-themes-acrylic-backdrop (z-index: 0) */
+body > #root,
+body > #app,
+body > .agy-shell,
+body[data-agy-theme] .agy-shell,
+body[data-agy-theme] .agy-inset-shell {
+  position: relative;
+  z-index: 1;
+}
+
+/* --- Layered Shadows + Inner Edge Highlights on Inset Panels & Composer --- */
+body[data-agy-theme] .agy-sheet[data-sheet-inset] [data-main-content-body],
+body[data-agy-theme] .agy-inset-shell [data-side-panel-body] {
+  box-shadow:
+    0 10px 34px rgba(0, 0, 0, 0.32),
+    inset 0 1px 0 rgba(255, 255, 255, 0.055) !important;
+}
+
+body[data-agy-theme] .surface-glass,
+body[data-agy-theme] .surface-composer > .surface-composer-card,
+body[data-agy-theme].dark .surface-composer > .surface-composer-card,
+body[data-agy-theme] .agy-fastpick.surface-glass,
+body[data-agy-theme] .quick-input-widget.surface-glass {
+  background: rgba(22, 27, 32, var(--agy-glass-alpha, 0.78)) !important;
+  -webkit-backdrop-filter: blur(24px) saturate(125%) !important;
+  backdrop-filter: blur(24px) saturate(125%) !important;
+  box-shadow:
+    0 8px 32px rgba(0, 0, 0, 0.34),
+    inset 0 1px 0 rgba(255, 255, 255, 0.07),
+    0 0 0 1px rgba(255, 255, 255, 0.08) !important;
+}
+
+body[data-agy-theme].dark .surface-composer:focus-within > .surface-composer-card {
+  box-shadow:
+    0 10px 36px rgba(0, 0, 0, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.11),
+    0 0 0 1px rgba(255, 255, 255, 0.14) !important;
+}
+
+::selection {
+  background: rgba(143, 180, 232, 0.26) !important;
+  color: #f3f5f8 !important;
+}
+
+textarea,
+input[type="text"],
+input[type="search"],
+[contenteditable="true"] {
+  caret-color: #d4dbe5 !important;
+}
+
+pre {
+  background-color: rgba(13, 16, 20, 0.82) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 10px !important;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+:not(pre) > code {
+  background-color: rgba(255, 255, 255, 0.07) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 5px !important;
+  padding: 0.1em 0.38em;
+}
+
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(255, 255, 255, 0.13);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
